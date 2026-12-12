@@ -1,0 +1,834 @@
+fileFormatVersion: 2
+guid: 3023599cc362abb4e878e9b9a3c14427
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4682310436480132063
+    second: Haudenosaunee_Shield_0
+  - first:
+      213: 6695168467791215466
+    second: Haudenosaunee_Shield_1
+  - first:
+      213: 7358249477177869994
+    second: Haudenosaunee_Shield_2
+  - first:
+      213: -2192349105066145139
+    second: Haudenosaunee_Shield_3
+  - first:
+      213: 4471272023263790930
+    second: Haudenosaunee_Shield_4
+  - first:
+      213: -7950516542287857290
+    second: Haudenosaunee_Shield_5
+  - first:
+      213: -6460290016387360951
+    second: Haudenosaunee_Shield_6
+  - first:
+      213: -4669453035918291529
+    second: Haudenosaunee_Shield_7
+  - first:
+      213: 1118741025136125515
+    second: Haudenosaunee_Shield_8
+  - first:
+      213: 4879557671289901774
+    second: Haudenosaunee_Shield_9
+  - first:
+      213: -6815994687921447025
+    second: Haudenosaunee_Shield_10
+  - first:
+      213: -7161293082793701289
+    second: Haudenosaunee_Shield_11
+  - first:
+      213: 2608175889861163712
+    second: Haudenosaunee_Shield_12
+  - first:
+      213: 3068065835776718617
+    second: Haudenosaunee_Shield_13
+  - first:
+      213: 2897948805622386132
+    second: Haudenosaunee_Shield_14
+  - first:
+      213: -947120279353458006
+    second: Haudenosaunee_Shield_15
+  - first:
+      213: 5119851045371821659
+    second: Haudenosaunee_Shield_16
+  - first:
+      213: 5937911495730184754
+    second: Haudenosaunee_Shield_17
+  - first:
+      213: -4205319036687818809
+    second: Haudenosaunee_Shield_18
+  - first:
+      213: -3650339130726375432
+    second: Haudenosaunee_Shield_19
+  - first:
+      213: 327095891417625391
+    second: Haudenosaunee_Shield_20
+  - first:
+      213: 8401643212925891916
+    second: Haudenosaunee_Shield_21
+  - first:
+      213: -3122050784115874032
+    second: Haudenosaunee_Shield_22
+  - first:
+      213: 594272014885462283
+    second: Haudenosaunee_Shield_23
+  - first:
+      213: -8337215545859530932
+    second: Haudenosaunee_Shield_24
+  - first:
+      213: 6650741056114266257
+    second: Haudenosaunee_Shield_25
+  - first:
+      213: -4826212765778731283
+    second: Haudenosaunee_Shield_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c5f794777150fb0800000000000000
+      internalID: -4682310436480132063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_1
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 1011
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b771abf340aec50800000000000000
+      internalID: 6695168467791215466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 606
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa604efe9e0cd1660800000000000000
+      internalID: 7358249477177869994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 601
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a03e0ca163391e0800000000000000
+      internalID: -2192349105066145139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_4
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 599
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257c7c027362d0e30800000000000000
+      internalID: 4471272023263790930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_5
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 607
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679b01414571aa190800000000000000
+      internalID: -7950516542287857290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_6
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 603
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9479a3b45707856a0800000000000000
+      internalID: -6460290016387360951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 589
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd88b22435c23fb0800000000000000
+      internalID: -4669453035918291529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 581
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4625e6f801968f00800000000000000
+      internalID: 1118741025136125515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 575
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2544a59dba7b340800000000000000
+      internalID: 4879557671289901774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_10
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 578
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f1e7ba1f8b861a0800000000000000
+      internalID: -6815994687921447025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_11
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 574
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7509e9322e9fd9c90800000000000000
+      internalID: -7161293082793701289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 564
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cab9e2372a123420800000000000000
+      internalID: 2608175889861163712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 550
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917bbf05f95f39a20800000000000000
+      internalID: 3068065835776718617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_14
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 158
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddc360b515973820800000000000000
+      internalID: 2897948805622386132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_15
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 160
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2819dbf172bd2f0800000000000000
+      internalID: -947120279353458006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_16
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 133
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ebc4e466d5d0740800000000000000
+      internalID: 5119851045371821659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_17
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232c4b28b03b76250800000000000000
+      internalID: 5937911495730184754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_18
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfd80bed94b3a5c0800000000000000
+      internalID: -4205319036687818809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_19
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 85
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff9853a6e3675dc0800000000000000
+      internalID: -3650339130726375432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_20
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 87
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23ff6feaf31a8400800000000000000
+      internalID: 327095891417625391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_21
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 70
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45f4040df1a89470800000000000000
+      internalID: 8401643212925891916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_22
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 75
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0172b0a6a5f3ca4d0800000000000000
+      internalID: -3122050784115874032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_23
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 60
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01243bbf374f3800800000000000000
+      internalID: 594272014885462283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_24
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 47
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f9d2d22a24c4c80800000000000000
+      internalID: -8337215545859530932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_25
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 51
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1901cced0cd2c4c50800000000000000
+      internalID: 6650741056114266257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haudenosaunee_Shield_26
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 32
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee9d455f09d50db0800000000000000
+      internalID: -4826212765778731283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Haudenosaunee_Shield_0: -4682310436480132063
+      Haudenosaunee_Shield_1: 6695168467791215466
+      Haudenosaunee_Shield_10: -6815994687921447025
+      Haudenosaunee_Shield_11: -7161293082793701289
+      Haudenosaunee_Shield_12: 2608175889861163712
+      Haudenosaunee_Shield_13: 3068065835776718617
+      Haudenosaunee_Shield_14: 2897948805622386132
+      Haudenosaunee_Shield_15: -947120279353458006
+      Haudenosaunee_Shield_16: 5119851045371821659
+      Haudenosaunee_Shield_17: 5937911495730184754
+      Haudenosaunee_Shield_18: -4205319036687818809
+      Haudenosaunee_Shield_19: -3650339130726375432
+      Haudenosaunee_Shield_2: 7358249477177869994
+      Haudenosaunee_Shield_20: 327095891417625391
+      Haudenosaunee_Shield_21: 8401643212925891916
+      Haudenosaunee_Shield_22: -3122050784115874032
+      Haudenosaunee_Shield_23: 594272014885462283
+      Haudenosaunee_Shield_24: -8337215545859530932
+      Haudenosaunee_Shield_25: 6650741056114266257
+      Haudenosaunee_Shield_26: -4826212765778731283
+      Haudenosaunee_Shield_3: -2192349105066145139
+      Haudenosaunee_Shield_4: 4471272023263790930
+      Haudenosaunee_Shield_5: -7950516542287857290
+      Haudenosaunee_Shield_6: -6460290016387360951
+      Haudenosaunee_Shield_7: -4669453035918291529
+      Haudenosaunee_Shield_8: 1118741025136125515
+      Haudenosaunee_Shield_9: 4879557671289901774
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

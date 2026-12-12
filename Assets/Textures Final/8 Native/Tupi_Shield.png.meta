@@ -1,0 +1,1016 @@
+fileFormatVersion: 2
+guid: 47f3a71f80a00514a930acf10015de98
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8449707310114503938
+    second: Tupi_Shield_0
+  - first:
+      213: -8837954181412741585
+    second: Tupi_Shield_1
+  - first:
+      213: 3373532866119155369
+    second: Tupi_Shield_2
+  - first:
+      213: -59179189873508056
+    second: Tupi_Shield_3
+  - first:
+      213: 9158106428611811910
+    second: Tupi_Shield_4
+  - first:
+      213: -2834657472628252175
+    second: Tupi_Shield_5
+  - first:
+      213: 256423870816090084
+    second: Tupi_Shield_6
+  - first:
+      213: 4874939684587773752
+    second: Tupi_Shield_7
+  - first:
+      213: -9078860366829058276
+    second: Tupi_Shield_8
+  - first:
+      213: -8485195811697316744
+    second: Tupi_Shield_9
+  - first:
+      213: 9162337416958458270
+    second: Tupi_Shield_10
+  - first:
+      213: -5024904918736774791
+    second: Tupi_Shield_11
+  - first:
+      213: 7588998534437770422
+    second: Tupi_Shield_12
+  - first:
+      213: 8515036121483615731
+    second: Tupi_Shield_13
+  - first:
+      213: 1321050051180395099
+    second: Tupi_Shield_14
+  - first:
+      213: -9000957063725007766
+    second: Tupi_Shield_15
+  - first:
+      213: 8294835306422606924
+    second: Tupi_Shield_16
+  - first:
+      213: 156769026514729314
+    second: Tupi_Shield_17
+  - first:
+      213: -6492385298085514405
+    second: Tupi_Shield_18
+  - first:
+      213: 1978843711520355778
+    second: Tupi_Shield_19
+  - first:
+      213: 249368637626717024
+    second: Tupi_Shield_20
+  - first:
+      213: -1753293994114849416
+    second: Tupi_Shield_21
+  - first:
+      213: 2993739023144796692
+    second: Tupi_Shield_22
+  - first:
+      213: -3880712220691172099
+    second: Tupi_Shield_23
+  - first:
+      213: 6088054153739513876
+    second: Tupi_Shield_24
+  - first:
+      213: 1296694426077929882
+    second: Tupi_Shield_25
+  - first:
+      213: 4097332826534941549
+    second: Tupi_Shield_26
+  - first:
+      213: -6230076070451005078
+    second: Tupi_Shield_27
+  - first:
+      213: -7664112406417700294
+    second: Tupi_Shield_28
+  - first:
+      213: -1520993841820793415
+    second: Tupi_Shield_29
+  - first:
+      213: -9045319725631829820
+    second: Tupi_Shield_30
+  - first:
+      213: -1599827207066702556
+    second: Tupi_Shield_31
+  - first:
+      213: 6332626803283804269
+    second: Tupi_Shield_32
+  - first:
+      213: 3680604976582822713
+    second: Tupi_Shield_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tupi_Shield_0
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 984
+        width: 161
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d7563b704634570800000000000000
+      internalID: 8449707310114503938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_1
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 984
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e17bb5f77495580800000000000000
+      internalID: -8837954181412741585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_2
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1011
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae332b944231de20800000000000000
+      internalID: 3373532866119155369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_3
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1004
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8218e7127d0cd2ff0800000000000000
+      internalID: -59179189873508056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_4
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 982
+        width: 59
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ad0ac6641281f70800000000000000
+      internalID: 9158106428611811910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_5
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 1015
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1261c1c0649a8d0800000000000000
+      internalID: -2834657472628252175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_6
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 996
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e77ce3e6200f8300800000000000000
+      internalID: 256423870816090084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 996
+        width: 79
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f1f4980d347a340800000000000000
+      internalID: 4874939684587773752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_8
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 997
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1708c52998610280800000000000000
+      internalID: -9078860366829058276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 976
+        height: 958
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c2622ad578e3a80800000000000000
+      internalID: -8485195811697316744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_10
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 707
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99341a2659272f70800000000000000
+      internalID: 9162337416958458270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_11
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 677
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979d4987993f34ab0800000000000000
+      internalID: -5024904918736774791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_12
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 676
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b49f1675f9815960800000000000000
+      internalID: 7588998534437770422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_13
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 660
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd96a6ec3c7b2670800000000000000
+      internalID: 8515036121483615731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_14
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 163
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a7e17b500555210800000000000000
+      internalID: 1321050051180395099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cb02a5d3d261380800000000000000
+      internalID: -9000957063725007766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 150
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c10b563cc2d1370800000000000000
+      internalID: 8294835306422606924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269b1395994fc2200800000000000000
+      internalID: 156769026514729314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_18
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 133
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53f4a238f966e5a0800000000000000
+      internalID: -6492385298085514405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_19
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 111
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5bf2b0fd3467b10800000000000000
+      internalID: 1978843711520355778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_20
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 123
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0631dd7647fe57300800000000000000
+      internalID: 249368637626717024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 50
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87565f5d66c0ba7e0800000000000000
+      internalID: -1753293994114849416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_22
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 116
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41245c0b7c5eb8920800000000000000
+      internalID: 2993739023144796692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_23
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 111
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df47f22dbc0f42ac0800000000000000
+      internalID: -3880712220691172099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_24
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 113
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4103cf63ffc1d7450800000000000000
+      internalID: 6088054153739513876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_25
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 116
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91aa98d5b8cef110800000000000000
+      internalID: 1296694426077929882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_26
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 86
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6399244f76acd830800000000000000
+      internalID: 4097332826534941549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_27
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 75
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a693b1182d25a89a0800000000000000
+      internalID: -6230076070451005078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_28
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a0fc06f5a93a590800000000000000
+      internalID: -7664112406417700294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 35
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b507b0d82854eae0800000000000000
+      internalID: -1520993841820793415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_30
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 32
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c881e932a1987280800000000000000
+      internalID: -9045319725631829820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42da8c4a1a54cc9e0800000000000000
+      internalID: -1599827207066702556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_32
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 4
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6049d0a68202e750800000000000000
+      internalID: 6332626803283804269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tupi_Shield_33
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 6
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b01cbb9b2241330800000000000000
+      internalID: 3680604976582822713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tupi_Shield_0: 8449707310114503938
+      Tupi_Shield_1: -8837954181412741585
+      Tupi_Shield_10: 9162337416958458270
+      Tupi_Shield_11: -5024904918736774791
+      Tupi_Shield_12: 7588998534437770422
+      Tupi_Shield_13: 8515036121483615731
+      Tupi_Shield_14: 1321050051180395099
+      Tupi_Shield_15: -9000957063725007766
+      Tupi_Shield_16: 8294835306422606924
+      Tupi_Shield_17: 156769026514729314
+      Tupi_Shield_18: -6492385298085514405
+      Tupi_Shield_19: 1978843711520355778
+      Tupi_Shield_2: 3373532866119155369
+      Tupi_Shield_20: 249368637626717024
+      Tupi_Shield_21: -1753293994114849416
+      Tupi_Shield_22: 2993739023144796692
+      Tupi_Shield_23: -3880712220691172099
+      Tupi_Shield_24: 6088054153739513876
+      Tupi_Shield_25: 1296694426077929882
+      Tupi_Shield_26: 4097332826534941549
+      Tupi_Shield_27: -6230076070451005078
+      Tupi_Shield_28: -7664112406417700294
+      Tupi_Shield_29: -1520993841820793415
+      Tupi_Shield_3: -59179189873508056
+      Tupi_Shield_30: -9045319725631829820
+      Tupi_Shield_31: -1599827207066702556
+      Tupi_Shield_32: 6332626803283804269
+      Tupi_Shield_33: 3680604976582822713
+      Tupi_Shield_4: 9158106428611811910
+      Tupi_Shield_5: -2834657472628252175
+      Tupi_Shield_6: 256423870816090084
+      Tupi_Shield_7: 4874939684587773752
+      Tupi_Shield_8: -9078860366829058276
+      Tupi_Shield_9: -8485195811697316744
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

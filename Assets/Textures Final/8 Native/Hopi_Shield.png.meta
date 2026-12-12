@@ -1,0 +1,1562 @@
+fileFormatVersion: 2
+guid: e6deb3f31f6ff0c47a2c643c70f6cfde
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2526878230135291440
+    second: Hopi_Shield_0
+  - first:
+      213: 6324995656616358468
+    second: Hopi_Shield_1
+  - first:
+      213: -8336654756137609106
+    second: Hopi_Shield_2
+  - first:
+      213: 1728249768733200500
+    second: Hopi_Shield_3
+  - first:
+      213: 1518156666755416948
+    second: Hopi_Shield_4
+  - first:
+      213: 1821391244043140679
+    second: Hopi_Shield_5
+  - first:
+      213: 1033602950661348735
+    second: Hopi_Shield_6
+  - first:
+      213: -2622830296385755297
+    second: Hopi_Shield_7
+  - first:
+      213: -1387946102996558038
+    second: Hopi_Shield_8
+  - first:
+      213: 3808368690330712057
+    second: Hopi_Shield_9
+  - first:
+      213: 6488448693097151472
+    second: Hopi_Shield_10
+  - first:
+      213: 2603081797152007478
+    second: Hopi_Shield_11
+  - first:
+      213: -3299000239909377242
+    second: Hopi_Shield_12
+  - first:
+      213: -6570359809978765024
+    second: Hopi_Shield_13
+  - first:
+      213: 4463697350533697957
+    second: Hopi_Shield_14
+  - first:
+      213: -5866355963672888655
+    second: Hopi_Shield_15
+  - first:
+      213: 6267219664825926739
+    second: Hopi_Shield_16
+  - first:
+      213: -7226284367473083689
+    second: Hopi_Shield_17
+  - first:
+      213: 3142194415746855497
+    second: Hopi_Shield_18
+  - first:
+      213: 2376480943541439762
+    second: Hopi_Shield_19
+  - first:
+      213: -2145861931606479886
+    second: Hopi_Shield_20
+  - first:
+      213: 1546854913372943342
+    second: Hopi_Shield_21
+  - first:
+      213: -5451032646074743580
+    second: Hopi_Shield_22
+  - first:
+      213: -1861830454834714643
+    second: Hopi_Shield_23
+  - first:
+      213: -1541516314067636813
+    second: Hopi_Shield_24
+  - first:
+      213: 3626356204930766669
+    second: Hopi_Shield_25
+  - first:
+      213: -5427405234758650807
+    second: Hopi_Shield_26
+  - first:
+      213: 3316657088742266073
+    second: Hopi_Shield_27
+  - first:
+      213: -375303153742181067
+    second: Hopi_Shield_28
+  - first:
+      213: -2087043634298873813
+    second: Hopi_Shield_29
+  - first:
+      213: -3989884590452103229
+    second: Hopi_Shield_30
+  - first:
+      213: -8200035811492079139
+    second: Hopi_Shield_31
+  - first:
+      213: -1379009568855398997
+    second: Hopi_Shield_32
+  - first:
+      213: -2303180381419259543
+    second: Hopi_Shield_33
+  - first:
+      213: -6174298885106456699
+    second: Hopi_Shield_34
+  - first:
+      213: -3860193564578906375
+    second: Hopi_Shield_35
+  - first:
+      213: 8120305964089922350
+    second: Hopi_Shield_36
+  - first:
+      213: 2378311157283824135
+    second: Hopi_Shield_37
+  - first:
+      213: 6536123707709868718
+    second: Hopi_Shield_38
+  - first:
+      213: -3648343236012613769
+    second: Hopi_Shield_39
+  - first:
+      213: -8749113134189478017
+    second: Hopi_Shield_40
+  - first:
+      213: 1997509830890884754
+    second: Hopi_Shield_41
+  - first:
+      213: -5926659435339937285
+    second: Hopi_Shield_42
+  - first:
+      213: 2826530030057520290
+    second: Hopi_Shield_43
+  - first:
+      213: 930316992008816524
+    second: Hopi_Shield_44
+  - first:
+      213: 6576576076892076437
+    second: Hopi_Shield_45
+  - first:
+      213: -5447494491010224199
+    second: Hopi_Shield_46
+  - first:
+      213: -802767419887064746
+    second: Hopi_Shield_47
+  - first:
+      213: -7602742202898904403
+    second: Hopi_Shield_48
+  - first:
+      213: 7670595933848245425
+    second: Hopi_Shield_49
+  - first:
+      213: -4997057260317027619
+    second: Hopi_Shield_50
+  - first:
+      213: -7048803741768776429
+    second: Hopi_Shield_51
+  - first:
+      213: -7966381140909419873
+    second: Hopi_Shield_52
+  - first:
+      213: 1340280493518840679
+    second: Hopi_Shield_53
+  - first:
+      213: -5573623932663029042
+    second: Hopi_Shield_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hopi_Shield_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d14e1e33a9beecd0800000000000000
+      internalID: -2526878230135291440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_1
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1008
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442b186d906e6c750800000000000000
+      internalID: 6324995656616358468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_2
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 1012
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68d8553ba04e4c80800000000000000
+      internalID: -8336654756137609106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_3
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1019
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4705e7c020afbf710800000000000000
+      internalID: 1728249768733200500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_4
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 930
+        width: 68
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4730953e173911510800000000000000
+      internalID: 1518156666755416948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_5
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1013
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74eb232bfa1e64910800000000000000
+      internalID: 1821391244043140679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_6
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 978
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d17f84868185e00800000000000000
+      internalID: 1033602950661348735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_7
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1008
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f576bc5edb5d99bd0800000000000000
+      internalID: -2622830296385755297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_8
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 994
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f908b7f560dbce0800000000000000
+      internalID: -1387946102996558038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_9
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 770
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7b1e0752b0ad430800000000000000
+      internalID: 3808368690330712057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 744
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb376785b99b0a50800000000000000
+      internalID: 6488448693097151472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 687
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635e7805a11002420800000000000000
+      internalID: 2603081797152007478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_12
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 741
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62be54ab2c89732d0800000000000000
+      internalID: -3299000239909377242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_13
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 740
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02176b7609461d4a0800000000000000
+      internalID: -6570359809978765024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_14
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 676
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1d963371d32fd30800000000000000
+      internalID: 4463697350533697957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_15
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 679
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba78431554869ea0800000000000000
+      internalID: -5866355963672888655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 673
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354ca4b7413a9f650800000000000000
+      internalID: 6267219664825926739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_17
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 679
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dafece77a417bb90800000000000000
+      internalID: -7226284367473083689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_18
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 333
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942becd4c215b9b20800000000000000
+      internalID: 3142194415746855497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_19
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 324
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21dc547b3d4faf020800000000000000
+      internalID: 2376480943541439762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_20
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 307
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbef8541fd5832e0800000000000000
+      internalID: -2145861931606479886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee379ae1958877510800000000000000
+      internalID: 1546854913372943342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_22
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 285
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e448af60ba0a54b0800000000000000
+      internalID: -5451032646074743580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_23
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 290
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7a293d0137926e0800000000000000
+      internalID: -1861830454834714643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 276
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd6784641f6b9ae0800000000000000
+      internalID: -1541516314067636813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_25
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 271
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d479eef41c7635230800000000000000
+      internalID: 3626356204930766669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_26
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 261
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9447d12d1bbfda4b0800000000000000
+      internalID: -5427405234758650807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_27
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 258
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d49340cc02270e20800000000000000
+      internalID: 3316657088742266073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_28
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 266
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d0d1625c7aacaf0800000000000000
+      internalID: -375303153742181067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_29
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 256
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2810ea4fd45903e0800000000000000
+      internalID: -2087043634298873813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 236
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c72c43ba1511a8c0800000000000000
+      internalID: -3989884590452103229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_31
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 222
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9588600ee933e80800000000000000
+      internalID: -8200035811492079139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_32
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 226
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5628a7a16ccdce0800000000000000
+      internalID: -1379009568855398997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_33
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 207
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9693bd755a57900e0800000000000000
+      internalID: -2303180381419259543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_34
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 200
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587a32870eb705aa0800000000000000
+      internalID: -6174298885106456699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_35
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 185
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe760bb766dd6ac0800000000000000
+      internalID: -3860193564578906375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_36
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 170
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23d019404f11b070800000000000000
+      internalID: 8120305964089922350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_37
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 162
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702204f8565710120800000000000000
+      internalID: 2378311157283824135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_38
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 173
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa4e0ed1e9f4ba50800000000000000
+      internalID: 6536123707709868718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_39
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 168
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fd4c6182b7e5dc0800000000000000
+      internalID: -3648343236012613769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_40
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 159
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f7ee095f7e49680800000000000000
+      internalID: -8749113134189478017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_41
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 163
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e0a91ab9498bb10800000000000000
+      internalID: 1997509830890884754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_42
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 164
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf988d3f4a640cda0800000000000000
+      internalID: -5926659435339937285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac7d84361ad93720800000000000000
+      internalID: 2826530030057520290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_44
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 153
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87023d006629ec00800000000000000
+      internalID: 930316992008816524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_45
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 146
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599fb750911b44b50800000000000000
+      internalID: 6576576076892076437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_46
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 138
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf207b5f9c9664b0800000000000000
+      internalID: -5447494491010224199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_47
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 143
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659ef5ce84ffbd4f0800000000000000
+      internalID: -802767419887064746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_48
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 138
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa075d5f32ad7690800000000000000
+      internalID: -7602742202898904403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_49
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 127
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4949c7c5e637a60800000000000000
+      internalID: 7670595933848245425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_50
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 134
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd25484b5e2e6aab0800000000000000
+      internalID: -4997057260317027619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_51
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 115
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3158d60d75e9d2e90800000000000000
+      internalID: -7048803741768776429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_52
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 119
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9219be5f8ab17190800000000000000
+      internalID: -7966381140909419873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_53
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763639bf102a99210800000000000000
+      internalID: 1340280493518840679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hopi_Shield_54
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 36
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec22106409286a2b0800000000000000
+      internalID: -5573623932663029042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hopi_Shield_0: -2526878230135291440
+      Hopi_Shield_1: 6324995656616358468
+      Hopi_Shield_10: 6488448693097151472
+      Hopi_Shield_11: 2603081797152007478
+      Hopi_Shield_12: -3299000239909377242
+      Hopi_Shield_13: -6570359809978765024
+      Hopi_Shield_14: 4463697350533697957
+      Hopi_Shield_15: -5866355963672888655
+      Hopi_Shield_16: 6267219664825926739
+      Hopi_Shield_17: -7226284367473083689
+      Hopi_Shield_18: 3142194415746855497
+      Hopi_Shield_19: 2376480943541439762
+      Hopi_Shield_2: -8336654756137609106
+      Hopi_Shield_20: -2145861931606479886
+      Hopi_Shield_21: 1546854913372943342
+      Hopi_Shield_22: -5451032646074743580
+      Hopi_Shield_23: -1861830454834714643
+      Hopi_Shield_24: -1541516314067636813
+      Hopi_Shield_25: 3626356204930766669
+      Hopi_Shield_26: -5427405234758650807
+      Hopi_Shield_27: 3316657088742266073
+      Hopi_Shield_28: -375303153742181067
+      Hopi_Shield_29: -2087043634298873813
+      Hopi_Shield_3: 1728249768733200500
+      Hopi_Shield_30: -3989884590452103229
+      Hopi_Shield_31: -8200035811492079139
+      Hopi_Shield_32: -1379009568855398997
+      Hopi_Shield_33: -2303180381419259543
+      Hopi_Shield_34: -6174298885106456699
+      Hopi_Shield_35: -3860193564578906375
+      Hopi_Shield_36: 8120305964089922350
+      Hopi_Shield_37: 2378311157283824135
+      Hopi_Shield_38: 6536123707709868718
+      Hopi_Shield_39: -3648343236012613769
+      Hopi_Shield_4: 1518156666755416948
+      Hopi_Shield_40: -8749113134189478017
+      Hopi_Shield_41: 1997509830890884754
+      Hopi_Shield_42: -5926659435339937285
+      Hopi_Shield_43: 2826530030057520290
+      Hopi_Shield_44: 930316992008816524
+      Hopi_Shield_45: 6576576076892076437
+      Hopi_Shield_46: -5447494491010224199
+      Hopi_Shield_47: -802767419887064746
+      Hopi_Shield_48: -7602742202898904403
+      Hopi_Shield_49: 7670595933848245425
+      Hopi_Shield_5: 1821391244043140679
+      Hopi_Shield_50: -4997057260317027619
+      Hopi_Shield_51: -7048803741768776429
+      Hopi_Shield_52: -7966381140909419873
+      Hopi_Shield_53: 1340280493518840679
+      Hopi_Shield_54: -5573623932663029042
+      Hopi_Shield_6: 1033602950661348735
+      Hopi_Shield_7: -2622830296385755297
+      Hopi_Shield_8: -1387946102996558038
+      Hopi_Shield_9: 3808368690330712057
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

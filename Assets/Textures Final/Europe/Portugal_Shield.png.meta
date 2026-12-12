@@ -1,0 +1,1198 @@
+fileFormatVersion: 2
+guid: bd236cb38fbf88e43beb0d5781cfd9e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2118638730429334675
+    second: Portugal_Shield_0
+  - first:
+      213: -8747989578467550080
+    second: Portugal_Shield_1
+  - first:
+      213: 854130550328973487
+    second: Portugal_Shield_2
+  - first:
+      213: -4495906303319921470
+    second: Portugal_Shield_3
+  - first:
+      213: 7462849011503594904
+    second: Portugal_Shield_4
+  - first:
+      213: 951868254943710973
+    second: Portugal_Shield_5
+  - first:
+      213: -3100359888330571561
+    second: Portugal_Shield_6
+  - first:
+      213: -94553267094319671
+    second: Portugal_Shield_7
+  - first:
+      213: -7360524471636652723
+    second: Portugal_Shield_8
+  - first:
+      213: -7176297242538201776
+    second: Portugal_Shield_9
+  - first:
+      213: -5927338920486287819
+    second: Portugal_Shield_10
+  - first:
+      213: -4143596164994322181
+    second: Portugal_Shield_11
+  - first:
+      213: 8517551487000833808
+    second: Portugal_Shield_12
+  - first:
+      213: 2466423445992209110
+    second: Portugal_Shield_13
+  - first:
+      213: -7259053560683821980
+    second: Portugal_Shield_14
+  - first:
+      213: -1312344368466036484
+    second: Portugal_Shield_15
+  - first:
+      213: -6051756066017480614
+    second: Portugal_Shield_16
+  - first:
+      213: 2255050300903432048
+    second: Portugal_Shield_17
+  - first:
+      213: -8925707814806790006
+    second: Portugal_Shield_18
+  - first:
+      213: -905665241349454822
+    second: Portugal_Shield_19
+  - first:
+      213: -2201792809358661252
+    second: Portugal_Shield_20
+  - first:
+      213: -2863515240533622676
+    second: Portugal_Shield_21
+  - first:
+      213: -4828096864780358127
+    second: Portugal_Shield_22
+  - first:
+      213: 4526947658401350900
+    second: Portugal_Shield_23
+  - first:
+      213: -1881443925341210087
+    second: Portugal_Shield_24
+  - first:
+      213: -2580062571274115898
+    second: Portugal_Shield_25
+  - first:
+      213: 1620652453385094265
+    second: Portugal_Shield_26
+  - first:
+      213: 6707046970000392610
+    second: Portugal_Shield_27
+  - first:
+      213: 3520606855104340854
+    second: Portugal_Shield_28
+  - first:
+      213: -6876576703171223538
+    second: Portugal_Shield_29
+  - first:
+      213: -3227831285089288090
+    second: Portugal_Shield_30
+  - first:
+      213: -7111905551353356222
+    second: Portugal_Shield_31
+  - first:
+      213: -1033448694886703311
+    second: Portugal_Shield_32
+  - first:
+      213: 2677586340512689772
+    second: Portugal_Shield_33
+  - first:
+      213: 8050666851088114604
+    second: Portugal_Shield_34
+  - first:
+      213: -7432514719135701131
+    second: Portugal_Shield_35
+  - first:
+      213: 550220831648765870
+    second: Portugal_Shield_36
+  - first:
+      213: -8837857119107561268
+    second: Portugal_Shield_37
+  - first:
+      213: 2042277472926535253
+    second: Portugal_Shield_38
+  - first:
+      213: -3665370450249856230
+    second: Portugal_Shield_39
+  - first:
+      213: -4851361333367672058
+    second: Portugal_Shield_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Portugal_Shield_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39400a643bae66d10800000000000000
+      internalID: 2118638730429334675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_1
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 800
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c5f94c3d5e89680800000000000000
+      internalID: -8747989578467550080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_2
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 780
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8da2cc53b7adb00800000000000000
+      internalID: 854130550328973487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_3
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 785
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc2d2799055b91c0800000000000000
+      internalID: -4495906303319921470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 770
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89dfb07d2ad519760800000000000000
+      internalID: 7462849011503594904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_5
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 752
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe04e87227b53d00800000000000000
+      internalID: 951868254943710973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_6
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 757
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0cf24ab1f49f4d0800000000000000
+      internalID: -3100359888330571561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 717
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd8d76fd4410bef0800000000000000
+      internalID: -94553267094319671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 708
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d0783adf92ad990800000000000000
+      internalID: -7360524471636652723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_9
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 694
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d25e7fdaba86c90800000000000000
+      internalID: -7176297242538201776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_10
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 686
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536411df7acddbda0800000000000000
+      internalID: -5927338920486287819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_11
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 678
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0b7dcdd3dfe76c0800000000000000
+      internalID: -4143596164994322181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_12
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 94
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fe8c213fb643670800000000000000
+      internalID: 8517551487000833808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_13
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da7f047e0f7a3220800000000000000
+      internalID: 2466423445992209110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 88
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46408e52f39a24b90800000000000000
+      internalID: -7259053560683821980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_15
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 81
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8f89effbd99cde0800000000000000
+      internalID: -1312344368466036484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5076b9ebe7d30ca0800000000000000
+      internalID: -6051756066017480614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_17
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 63
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f9cf70d4c8b4f10800000000000000
+      internalID: 2255050300903432048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_18
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 67
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8063896804812480800000000000000
+      internalID: -8925707814806790006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_19
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 63
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1482fbe24e6e63f0800000000000000
+      internalID: -905665241349454822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_20
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 69
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79ea210b19a171e0800000000000000
+      internalID: -2201792809358661252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_21
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 69
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60831f6f00c248d0800000000000000
+      internalID: -2863515240533622676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_22
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 50
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ee6995b772ffcb0800000000000000
+      internalID: -4828096864780358127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_23
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 47
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f48cc719e2f2de30800000000000000
+      internalID: 4526947658401350900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_24
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 55
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a783dd7b4c3e5e0800000000000000
+      internalID: -1881443925341210087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 36
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4ececd2c6c13cd0800000000000000
+      internalID: -2580062571274115898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_26
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 17
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974426cd1d6bd7610800000000000000
+      internalID: 1620652453385094265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1cbba0fa7341d50800000000000000
+      internalID: 6707046970000392610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_28
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 18
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673ac402845bbd030800000000000000
+      internalID: 3520606855104340854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_29
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 26
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00a0c01ced7190a0800000000000000
+      internalID: -6876576703171223538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_30
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 28
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6604c594c807433d0800000000000000
+      internalID: -3227831285089288090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_31
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 24
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240647fd49f6d4d90800000000000000
+      internalID: -7111905551353356222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13fdfaf23e378a1f0800000000000000
+      internalID: -1033448694886703311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_33
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e62b91792b82520800000000000000
+      internalID: 2677586340512689772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_34
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 13
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3ae18c8d6b9bf60800000000000000
+      internalID: 8050666851088114604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_35
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 15
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577ed0afd376ad890800000000000000
+      internalID: -7432514719135701131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_36
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 18
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7d1726ee6c2a700800000000000000
+      internalID: 550220831648765870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_37
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 18
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8cfef66cf995580800000000000000
+      internalID: -8837857119107561268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_38
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 0
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e819a8a80a75c10800000000000000
+      internalID: 2042277472926535253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_39
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 6
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1bc4a6defcf12dc0800000000000000
+      internalID: -3665370450249856230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portugal_Shield_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603fd8722908cacb0800000000000000
+      internalID: -4851361333367672058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Portugal_Shield_0: 2118638730429334675
+      Portugal_Shield_1: -8747989578467550080
+      Portugal_Shield_10: -5927338920486287819
+      Portugal_Shield_11: -4143596164994322181
+      Portugal_Shield_12: 8517551487000833808
+      Portugal_Shield_13: 2466423445992209110
+      Portugal_Shield_14: -7259053560683821980
+      Portugal_Shield_15: -1312344368466036484
+      Portugal_Shield_16: -6051756066017480614
+      Portugal_Shield_17: 2255050300903432048
+      Portugal_Shield_18: -8925707814806790006
+      Portugal_Shield_19: -905665241349454822
+      Portugal_Shield_2: 854130550328973487
+      Portugal_Shield_20: -2201792809358661252
+      Portugal_Shield_21: -2863515240533622676
+      Portugal_Shield_22: -4828096864780358127
+      Portugal_Shield_23: 4526947658401350900
+      Portugal_Shield_24: -1881443925341210087
+      Portugal_Shield_25: -2580062571274115898
+      Portugal_Shield_26: 1620652453385094265
+      Portugal_Shield_27: 6707046970000392610
+      Portugal_Shield_28: 3520606855104340854
+      Portugal_Shield_29: -6876576703171223538
+      Portugal_Shield_3: -4495906303319921470
+      Portugal_Shield_30: -3227831285089288090
+      Portugal_Shield_31: -7111905551353356222
+      Portugal_Shield_32: -1033448694886703311
+      Portugal_Shield_33: 2677586340512689772
+      Portugal_Shield_34: 8050666851088114604
+      Portugal_Shield_35: -7432514719135701131
+      Portugal_Shield_36: 550220831648765870
+      Portugal_Shield_37: -8837857119107561268
+      Portugal_Shield_38: 2042277472926535253
+      Portugal_Shield_39: -3665370450249856230
+      Portugal_Shield_4: 7462849011503594904
+      Portugal_Shield_40: -4851361333367672058
+      Portugal_Shield_5: 951868254943710973
+      Portugal_Shield_6: -3100359888330571561
+      Portugal_Shield_7: -94553267094319671
+      Portugal_Shield_8: -7360524471636652723
+      Portugal_Shield_9: -7176297242538201776
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

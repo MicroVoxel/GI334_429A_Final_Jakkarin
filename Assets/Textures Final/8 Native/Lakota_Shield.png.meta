@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: eed0aab692b09824985bcd9ef5690abf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1557840521447954053
+    second: Lakota_Shield_0
+  - first:
+      213: 4939149127096830469
+    second: Lakota_Shield_1
+  - first:
+      213: -7975229003215091860
+    second: Lakota_Shield_2
+  - first:
+      213: 1786993598662224453
+    second: Lakota_Shield_3
+  - first:
+      213: 9123086527861505713
+    second: Lakota_Shield_4
+  - first:
+      213: 5259301794293292041
+    second: Lakota_Shield_5
+  - first:
+      213: 3254141959988381979
+    second: Lakota_Shield_6
+  - first:
+      213: -2529340196554642979
+    second: Lakota_Shield_7
+  - first:
+      213: -3476551188617127315
+    second: Lakota_Shield_8
+  - first:
+      213: -3256240255126203935
+    second: Lakota_Shield_9
+  - first:
+      213: -3804123044395880841
+    second: Lakota_Shield_10
+  - first:
+      213: -8592669872928459719
+    second: Lakota_Shield_11
+  - first:
+      213: -1372826553195557464
+    second: Lakota_Shield_12
+  - first:
+      213: 3342142605046390360
+    second: Lakota_Shield_13
+  - first:
+      213: 2279109815018992294
+    second: Lakota_Shield_14
+  - first:
+      213: 1200137925973860376
+    second: Lakota_Shield_15
+  - first:
+      213: -22488740195071087
+    second: Lakota_Shield_16
+  - first:
+      213: -2528639685697667207
+    second: Lakota_Shield_17
+  - first:
+      213: -2285224727001955951
+    second: Lakota_Shield_18
+  - first:
+      213: 1375457007544635883
+    second: Lakota_Shield_19
+  - first:
+      213: -6117078719740632951
+    second: Lakota_Shield_20
+  - first:
+      213: -4381239800454497884
+    second: Lakota_Shield_21
+  - first:
+      213: 8716629055445200736
+    second: Lakota_Shield_22
+  - first:
+      213: -22239816274752385
+    second: Lakota_Shield_23
+  - first:
+      213: -4604714946578632450
+    second: Lakota_Shield_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lakota_Shield_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1023
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5865d9153bf8e9510800000000000000
+      internalID: 1557840521447954053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_1
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1017
+        width: 72
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a894d56f16b8440800000000000000
+      internalID: 4939149127096830469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_2
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67c8f4e97b425190800000000000000
+      internalID: -7975229003215091860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_3
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 76
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54aa828c53dacc810800000000000000
+      internalID: 1786993598662224453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_4
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 74
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be36546cd6bb9e70800000000000000
+      internalID: 9123086527861505713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_5
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 66
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c1d6fed1bccf840800000000000000
+      internalID: 5259301794293292041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_6
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 52
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b190dc51fd8092d20800000000000000
+      internalID: 3254141959988381979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_7
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 67
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd96e340e7af5ecd0800000000000000
+      internalID: -2529340196554642979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_8
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 55
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a930f0d1fc0cfc0800000000000000
+      internalID: -3476551188617127315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_9
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 42
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e110e18db28fc2d0800000000000000
+      internalID: -3256240255126203935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_10
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 47
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ee7e80f3a053bc0800000000000000
+      internalID: -3804123044395880841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_11
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 31
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934f5e7c644b0c880800000000000000
+      internalID: -8592669872928459719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_12
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 16
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad0e8ef58db2fce0800000000000000
+      internalID: -1372826553195557464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_13
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 29
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e1d7aedfca16e20800000000000000
+      internalID: 3342142605046390360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_14
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 28
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a230503d4601af10800000000000000
+      internalID: 2279109815018992294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_15
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 16
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8106527c51fb7a010800000000000000
+      internalID: 1200137925973860376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_16
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 30
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b0a352c9a10bff0800000000000000
+      internalID: -22488740195071087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_17
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 24
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ff8096a9778ecd0800000000000000
+      internalID: -2528639685697667207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_18
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 15
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1910c1be7304940e0800000000000000
+      internalID: -2285224727001955951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_19
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 11
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be115826cda961310800000000000000
+      internalID: 1375457007544635883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_20
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 9
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98022c66055cb1ba0800000000000000
+      internalID: -6117078719740632951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_21
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 0
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a93b124d95b233c0800000000000000
+      internalID: -4381239800454497884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_22
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 15
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06fe8a871ffa7f870800000000000000
+      internalID: 8716629055445200736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_23
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 0
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7cc213410df0bff0800000000000000
+      internalID: -22239816274752385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lakota_Shield_24
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 0
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0bf352724c810c0800000000000000
+      internalID: -4604714946578632450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lakota_Shield_0: 1557840521447954053
+      Lakota_Shield_1: 4939149127096830469
+      Lakota_Shield_10: -3804123044395880841
+      Lakota_Shield_11: -8592669872928459719
+      Lakota_Shield_12: -1372826553195557464
+      Lakota_Shield_13: 3342142605046390360
+      Lakota_Shield_14: 2279109815018992294
+      Lakota_Shield_15: 1200137925973860376
+      Lakota_Shield_16: -22488740195071087
+      Lakota_Shield_17: -2528639685697667207
+      Lakota_Shield_18: -2285224727001955951
+      Lakota_Shield_19: 1375457007544635883
+      Lakota_Shield_2: -7975229003215091860
+      Lakota_Shield_20: -6117078719740632951
+      Lakota_Shield_21: -4381239800454497884
+      Lakota_Shield_22: 8716629055445200736
+      Lakota_Shield_23: -22239816274752385
+      Lakota_Shield_24: -4604714946578632450
+      Lakota_Shield_3: 1786993598662224453
+      Lakota_Shield_4: 9123086527861505713
+      Lakota_Shield_5: 5259301794293292041
+      Lakota_Shield_6: 3254141959988381979
+      Lakota_Shield_7: -2529340196554642979
+      Lakota_Shield_8: -3476551188617127315
+      Lakota_Shield_9: -3256240255126203935
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

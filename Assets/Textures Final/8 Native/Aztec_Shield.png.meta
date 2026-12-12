@@ -1,0 +1,860 @@
+fileFormatVersion: 2
+guid: 55e81ee7698ffef44b2079d037f5851c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2086585817001349189
+    second: Aztec_Shield_0
+  - first:
+      213: -2781966093991457969
+    second: Aztec_Shield_1
+  - first:
+      213: -4113511126260329788
+    second: Aztec_Shield_2
+  - first:
+      213: 4625469130683128424
+    second: Aztec_Shield_3
+  - first:
+      213: -3531588720128420929
+    second: Aztec_Shield_4
+  - first:
+      213: -5011611591137122215
+    second: Aztec_Shield_5
+  - first:
+      213: 5055813369883227494
+    second: Aztec_Shield_6
+  - first:
+      213: -3986302166355571445
+    second: Aztec_Shield_7
+  - first:
+      213: -7103273638509779099
+    second: Aztec_Shield_8
+  - first:
+      213: -3164754489119970218
+    second: Aztec_Shield_9
+  - first:
+      213: -3022512247229148402
+    second: Aztec_Shield_10
+  - first:
+      213: 587018750785587063
+    second: Aztec_Shield_11
+  - first:
+      213: -8099840023443004028
+    second: Aztec_Shield_12
+  - first:
+      213: -621518206166766960
+    second: Aztec_Shield_13
+  - first:
+      213: -772109557910842014
+    second: Aztec_Shield_14
+  - first:
+      213: 479934224784513717
+    second: Aztec_Shield_15
+  - first:
+      213: 2010780723802825899
+    second: Aztec_Shield_16
+  - first:
+      213: 8396389196825110035
+    second: Aztec_Shield_17
+  - first:
+      213: 4542121200003145041
+    second: Aztec_Shield_18
+  - first:
+      213: 1671231989819256565
+    second: Aztec_Shield_19
+  - first:
+      213: 5711125723951550922
+    second: Aztec_Shield_20
+  - first:
+      213: 1227272730846936514
+    second: Aztec_Shield_21
+  - first:
+      213: -2250603576544931381
+    second: Aztec_Shield_22
+  - first:
+      213: -5990830353176400657
+    second: Aztec_Shield_23
+  - first:
+      213: -7141887289506642881
+    second: Aztec_Shield_24
+  - first:
+      213: 5541894465036285026
+    second: Aztec_Shield_25
+  - first:
+      213: 3686111417284935316
+    second: Aztec_Shield_26
+  - first:
+      213: -9015516380587350528
+    second: Aztec_Shield_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Aztec_Shield_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540dbbfceba05fc10800000000000000
+      internalID: 2086585817001349189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 292
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b4576b3987469d0800000000000000
+      internalID: -2781966093991457969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 280
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2d2abcc6fd9e6c0800000000000000
+      internalID: -4113511126260329788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 262
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a17e5eaa7f03040800000000000000
+      internalID: 4625469130683128424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_4
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 264
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb318fb25c64dfec0800000000000000
+      internalID: -3531588720128420929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_5
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 255
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958aa0e7fcd237ab0800000000000000
+      internalID: -5011611591137122215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 237
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6657f8a197bd92640800000000000000
+      internalID: 5055813369883227494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_7
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 247
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d810fcc4fcda8c0800000000000000
+      internalID: -3986302166355571445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_8
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 247
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5676a32b24a1c6d90800000000000000
+      internalID: -7103273638509779099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_9
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 240
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c6eaa4f888414d0800000000000000
+      internalID: -3164754489119970218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_10
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 226
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0393a60021ed06d0800000000000000
+      internalID: -3022512247229148402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_11
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 219
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77781159172852800800000000000000
+      internalID: 587018750785587063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_12
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 226
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4852039d966979f80800000000000000
+      internalID: -8099840023443004028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 223
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09aedf30c7cef57f0800000000000000
+      internalID: -621518206166766960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_14
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 218
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2655a09a27ae845f0800000000000000
+      internalID: -772109557910842014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_15
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 214
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba55d772a119a600800000000000000
+      internalID: 479934224784513717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_16
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 212
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4687b2a6ab7eb10800000000000000
+      internalID: 2010780723802825899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_17
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 201
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31620b01d77f58470800000000000000
+      internalID: 8396389196825110035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_18
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 209
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d55fc8a2bd80f30800000000000000
+      internalID: 4542121200003145041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe2272e3a8613710800000000000000
+      internalID: 1671231989819256565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_20
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 160
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac15abb469ef14f40800000000000000
+      internalID: 5711125723951550922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_21
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 153
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdb7acdb06280110800000000000000
+      internalID: 1227272730846936514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_22
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 132
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1d0d9a8ff34c0e0800000000000000
+      internalID: -2250603576544931381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_23
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 137
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fecea49d88b4cdca0800000000000000
+      internalID: -5990830353176400657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_24
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 100
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34441b795be2ec90800000000000000
+      internalID: -7141887289506642881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_25
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 101
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264f03b57a3c8ec40800000000000000
+      internalID: 5541894465036285026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_26
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 87
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49eb7cdddc2b72330800000000000000
+      internalID: 3686111417284935316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aztec_Shield_27
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 80
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006206c3e9372e280800000000000000
+      internalID: -9015516380587350528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Aztec_Shield_0: 2086585817001349189
+      Aztec_Shield_1: -2781966093991457969
+      Aztec_Shield_10: -3022512247229148402
+      Aztec_Shield_11: 587018750785587063
+      Aztec_Shield_12: -8099840023443004028
+      Aztec_Shield_13: -621518206166766960
+      Aztec_Shield_14: -772109557910842014
+      Aztec_Shield_15: 479934224784513717
+      Aztec_Shield_16: 2010780723802825899
+      Aztec_Shield_17: 8396389196825110035
+      Aztec_Shield_18: 4542121200003145041
+      Aztec_Shield_19: 1671231989819256565
+      Aztec_Shield_2: -4113511126260329788
+      Aztec_Shield_20: 5711125723951550922
+      Aztec_Shield_21: 1227272730846936514
+      Aztec_Shield_22: -2250603576544931381
+      Aztec_Shield_23: -5990830353176400657
+      Aztec_Shield_24: -7141887289506642881
+      Aztec_Shield_25: 5541894465036285026
+      Aztec_Shield_26: 3686111417284935316
+      Aztec_Shield_27: -9015516380587350528
+      Aztec_Shield_3: 4625469130683128424
+      Aztec_Shield_4: -3531588720128420929
+      Aztec_Shield_5: -5011611591137122215
+      Aztec_Shield_6: 5055813369883227494
+      Aztec_Shield_7: -3986302166355571445
+      Aztec_Shield_8: -7103273638509779099
+      Aztec_Shield_9: -3164754489119970218
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
