@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 429d88d3deb48ff488420610fa895bd1, type: 3}
+  m_Name: _Lakota
+  m_EditorClassIdentifier: Assembly-CSharp::FactionData
+  nation: 11
+  isEuropean: 0
+  flagIcon: {fileID: 21300000, guid: 0d8068f970cc69e4a9aa5e2802fea431, type: 3}
+  shieldIcon: {fileID: 21300000, guid: 908bac841be8e9744a8c2d645ea63db0, type: 3}
+  unitIcon: {fileID: 21300000, guid: 9e13fd316e3b19044aff57b4a1db886d, type: 3}
+  townIcon: {fileID: 21300000, guid: 339ae57873100c1428be4dbad0614b14, type: 3}
+  isTropicalNatives: 0
+  leaderSprite: {fileID: 21300000, guid: c1e4cd8a552cf5842bcef2684473d988, type: 3}

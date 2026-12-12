@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 429d88d3deb48ff488420610fa895bd1, type: 3}
+  m_Name: _Aztec
+  m_EditorClassIdentifier: Assembly-CSharp::FactionData
+  nation: 5
+  isEuropean: 0
+  flagIcon: {fileID: 21300000, guid: 2c9220afcd497e6439a4100e57f401a5, type: 3}
+  shieldIcon: {fileID: 21300000, guid: 4635124580bc0ea408ee2b1484ebca26, type: 3}
+  unitIcon: {fileID: 21300000, guid: cf88e34350c824e4798fa18af2efb8e5, type: 3}
+  townIcon: {fileID: 21300000, guid: d1df8ee35b3c45945bced8fd1e26587b, type: 3}
+  isTropicalNatives: 1
+  leaderSprite: {fileID: 21300000, guid: a708e1fda6d17e1439d9fb98c3fd5bd3, type: 3}

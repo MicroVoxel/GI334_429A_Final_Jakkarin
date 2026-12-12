@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 429d88d3deb48ff488420610fa895bd1, type: 3}
+  m_Name: _Inca
+  m_EditorClassIdentifier: Assembly-CSharp::FactionData
+  nation: 10
+  isEuropean: 0
+  flagIcon: {fileID: 21300000, guid: d5120e947ba51dd4ba296ffbf66d9529, type: 3}
+  shieldIcon: {fileID: 21300000, guid: bdf2b5939d3c033458833d19f12b6b3c, type: 3}
+  unitIcon: {fileID: 21300000, guid: cf88e34350c824e4798fa18af2efb8e5, type: 3}
+  townIcon: {fileID: 21300000, guid: 0fde9ce11a19fda4dbb745cf7e44af15, type: 3}
+  isTropicalNatives: 1
+  leaderSprite: {fileID: 21300000, guid: bead09d5de8c7404cba6c85818b6c032, type: 3}

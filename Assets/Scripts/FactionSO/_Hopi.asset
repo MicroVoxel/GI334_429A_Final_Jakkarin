@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 429d88d3deb48ff488420610fa895bd1, type: 3}
+  m_Name: _Hopi
+  m_EditorClassIdentifier: Assembly-CSharp::FactionData
+  nation: 9
+  isEuropean: 0
+  flagIcon: {fileID: 21300000, guid: 7f114db3803230541b16910e63b9e408, type: 3}
+  shieldIcon: {fileID: 21300000, guid: fc05381cf8481fa4faf8302023d327ef, type: 3}
+  unitIcon: {fileID: 21300000, guid: cf88e34350c824e4798fa18af2efb8e5, type: 3}
+  townIcon: {fileID: 21300000, guid: 69d80ff5edb5bf64fa3ef4c75b63d252, type: 3}
+  isTropicalNatives: 1
+  leaderSprite: {fileID: 21300000, guid: 2901e0b5890e23442b55ebf4260a174d, type: 3}

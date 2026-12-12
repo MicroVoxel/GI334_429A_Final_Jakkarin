@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 429d88d3deb48ff488420610fa895bd1, type: 3}
+  m_Name: -France
+  m_EditorClassIdentifier: Assembly-CSharp::FactionData
+  nation: 1
+  isEuropean: 1
+  flagIcon: {fileID: 21300000, guid: 8fb19d8d17ecf3642ba75f83e368a062, type: 3}
+  shieldIcon: {fileID: 21300000, guid: 72223a6d43aaad1429a74b09ff528ade, type: 3}
+  unitIcon: {fileID: 21300000, guid: 7a0cb6808bc042e498ecd98513ec322d, type: 3}
+  townIcon: {fileID: 21300000, guid: 8ea33d7a27cf9fd4f86ceec7c9c34c7e, type: 3}
+  isTropicalNatives: 0
+  leaderSprite: {fileID: 21300000, guid: 6ec19ba921eb24049a4e6c199bed37be, type: 3}
